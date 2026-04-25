@@ -14,18 +14,21 @@ datasource db {
 }
 
 model Product {
-  id             String      @id @default(uuid())
-  name_uz        String
-  name_en        String
-  name_ru        String
-  description_uz String
-  description_ru String
-  description_en String
-  price          Decimal     @db.Decimal(10, 2)
-  image          String
-  createdAt      DateTime    @default(now())
-  updatedAt      DateTime    @updatedAt
-  OrderItem      OrderItem[]
+  id                   String @id @default(uuid())
+  name_uz              String
+  name_en              String
+  name_ru              String
+  description_uz       String
+  description_ru       String
+  description_en       String
+  SanatTexnikasi       String
+  QoldaIshlashJarayoni String
+
+  price     Decimal     @db.Decimal(10, 2)
+  image     String
+  createdAt DateTime    @default(now())
+  updatedAt DateTime    @updatedAt
+  OrderItem OrderItem[]
 }
 
 model Order {
